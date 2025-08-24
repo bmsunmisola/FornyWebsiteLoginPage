@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+      }
+      .container {
+        width: 65%;
+        height: 85vh;
+        /* background-color: red; */
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+      }
+      .left {
+        height: 240px;
+      }
+      .right {
+        /* background-color: blue; */
+      }
+      .logo {
+        height: 40px;
+        margin-bottom: 25px;
+      }
+      .loginHolder {
+        display: flex;
+        gap: 20px;
+      }
+      .text {
+        font-size: 19px;
+      }
+      .textl {
+        font-size: 19px;
+        border-bottom-width: 3px;
+        border-bottom-style: solid;
+        border-bottom-color: blue;
+        height: 30px;
+      }
+      .usetext {
+        margin-top: 15px;
+      }
+      .inputHolder {
+        width: 300px;
+        height: 25px;
+        background-color: white;
+        display: flex;
+        border-bottom-width: 1px;
+        border-bottom-style: solid;
+        border-bottom-color: black;
+        align-items: center;
+        margin-top: 25px;
+      }
+      .emailinput {
+        flex: 1;
+        border: none;
+        outline: none;
+        padding-left: 10px;
+      }
+      .lock {
+        height: 20px;
+        margin-left: 20px;
+      }
+      .loginandforgotpassholder {
+        display: flex;
+        width: 300px;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 35px;
+      }
+      .btnlogin {
+        width: 150px;
+        height: 35px;
+        background-color: blue;
+        border: none;
+        color: white;
+        font-size: 18px;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img class="left" src="./formy.svg" />
+      <div class="right">
+        <img src="./fornylogo.svg" alt="" class="logo" />
+        <div class="loginHolder">
+          <p class="textl">Login</p>
+          <p class="text">Register</p>
+        </div>
+        <p class="usetext">Use your credentials to login into account.</p>
+        <div class="inputHolder">
+          <img src="./mailIcon.jpeg" alt="" class="lock" />
+          <input type="text" placeholder="Email Address" class="emailinput" />
+        </div>
+        <div class="inputHolder">
+          <img src="./lock.jpeg" alt="" class="lock" />
+          <input type="text" placeholder="Password" class="emailinput" />
+        </div>
+
+        <div class="loginandforgotpassholder">
+          <button class="btnlogin">Login</button>
+          <p>Forgot password</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
